@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:fitsSystemWindows="false"
+    android:layout_height="match_parent"
+    android:background="#FF7043">
+    <!-- Fondo: Naranja vibrante de la marca -->
+
+    <!-- CÍRCULO DECORATIVO DE FONDO (Glow Solar) -->
+    <!-- Simula un resplandor detrás del logo usando una CardView circular translúcida -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/logoContainer"
+        android:layout_width="170dp"
+        android:layout_height="165dp"
+        app:cardBackgroundColor="#33FFFFFF"
+        app:cardCornerRadius="90dp"
+        app:cardElevation="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.4"
+        app:strokeWidth="0dp">
+
+        <!-- EL LOGO -->
+        <ImageView
+            android:id="@+id/imgLogo"
+            android:layout_width="181dp"
+            android:layout_height="202dp"
+            android:layout_gravity="center"
+            android:src="@drawable/sunutechl"
+
+            tools:ignore="ContentDescription" />
+        <!-- Tint blanco para contraste máximo -->
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- NOMBRE DE LA APP -->
+    <TextView
+        android:id="@+id/textBrand"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="SunTech"
+        android:textColor="#FFFFFF"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.02"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/logoContainer" />
+
+    <!-- SLOGAN / SUBTÍTULO -->
+    <TextView
+        android:id="@+id/textSlogan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Sistemas de energia"
+        android:textColor="#FFE0B2"
+        android:textSize="16sp"
+        android:letterSpacing="0.1"
+        android:textAllCaps="true"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textBrand" />
+
+    <!-- FOOTER (Versión o Desarrollador) -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginBottom="32dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Powered by"
+            android:textColor="#CCFFFFFF"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="HPA"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:layout_marginTop="2dp"/>
+
+    </LinearLayout>
+
+    <!-- ELEMENTO DECORATIVO ESQUINA SUPERIOR (Opcional) -->
+    <View
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:background="#1AFFFFFF"
+        android:translationX="60dp"
+        android:translationY="-60dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Full"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
